@@ -1,8 +1,12 @@
 
-| Framework |   | Languages | Platforms | Initial release |
-| --------- | - | --------- | --------- | --------------- |
-| [Kivy.org](https://kivy.org/)               | GUI apps                                       | Python     | Android, iOS, Linux, macOS and Windows | 2011 |
-| [ReactNative.dev](https://reactnative.dev/) | native apps                                    | JavaScript | Android, iOS, and more | 2015 |
-| [Flutter.dev](https://flutter.dev/)         | mobile, web, desktop, and embedded experiences | Dart       | Android, iOS, web, macOS, Windows, and Linux | 2017 |
-| [Tauri.app](https://tauri.app/)             | applications                                   | Rust       | Linux, macOS, Windows, Android and iOS | 2020 |
-| [Lynx](https://lynxjs.org/)                 | native UIs                                     | JavaScript | Android, iOS, and Web | 2025 |
+| Framework                                      |                                                | Languages  | Platforms                                    | Initial release |
+| ---------------------------------------------- | ---------------------------------------------- | ---------- | -------------------------------------------- | --------------- |
+| [Kivy.org](https://kivy.org/) | [GUI apps](https://kivy.org/) | [Python](https://kivy.org/) | [Android, iOS, Linux, macOS and Windows](https://kivy.org/) | [2011](https://en.wikipedia.org/wiki/Kivy_(framework)) |
+| [NW.js](https://nwjs.io/) | [applications](https://nwjs.io/) | JavaScript | [Linux, Mac OS X and Windows](https://nwjs.io/) | [2013](https://github.com/nwjs/nw.js/blob/main/CHANGELOG.md) | 
+| [Ionic Framework](https://ionicframework.com/) | [mobile apps](https://ionicframework.com/) | [HTML, CSS, and JavaScript](https://ionicframework.com/docs) | [iOS, Android, and the web](https://ionicframework.com/docs) | [2013](https://en.wikipedia.org/wiki/Ionic_(mobile_app_framework)) |
+| [Quasar Framework](https://quasar.dev/) | [responsive Single Page Apps, SSR Apps, PWAs, Browser extensions, Hybrid Mobile Apps and Electron Apps](https://github.com/quasarframework/quasar) | JavaScript | [2015](https://en.wikipedia.org/wiki/Quasar_Framework) |
+| [ReactNative.dev](https://reactnative.dev/) | [native apps](https://reactnative.dev/) | [JavaScript](https://reactnative.dev/) | [Android, iOS, and more](https://reactnative.dev/) | [2015](https://en.wikipedia.org/wiki/React_Native) |
+| [Flutter.dev](https://flutter.dev/) | [mobile, web, desktop, and embedded experiences](https://flutter.dev/) | [powered by Dart](https://flutter.dev/) | Android, iOS, web, macOS, Windows, and Linux | [2017](https://en.wikipedia.org/wiki/Flutter_(software)) |
+| [.NET MAUI](https://dot.net/maui) | [native device applications](https://github.com/dotnet/maui) | [C# and XAML](https://github.com/dotnet/maui) | [Android, iOS, iPadOS, macOS, and Windows](https://github.com/dotnet/maui) | [2020](https://en.wikipedia.org/wiki/Xamarin#.NET_MAUI) |
+| [Tauri.app](https://tauri.app/) | [applications](https://tauri.app/) | [Write your frontend in JavaScript, application logic in Rust, and integrate deep into the system with Swift and Kotlin.](https://tauri.app/) | [Linux, macOS, Windows, Android and iOS](https://tauri.app/) | [2020](https://en.wikipedia.org/wiki/Tauri_(software_framework)) |
+| [Lynx](https://lynxjs.org/) | [native UIs](https://github.com/lynx-family/lynx) | JavaScript | [Android, iOS, and Web](https://github.com/lynx-family/lynx) | [2025](https://lynxjs.org/blog/lynx-unlock-native-for-more.html) |
