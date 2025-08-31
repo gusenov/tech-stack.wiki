@@ -1,0 +1,2 @@
+- ByteByteGo
+   - [EP177: The Modern Software Stack](https://blog.bytebytego.com/p/ep177-the-modern-software-stack)
