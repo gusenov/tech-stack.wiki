@@ -1,0 +1,22 @@
+- [HETZNER](https://hetzner.com/)
+   - OS Images
+      - Ubuntu
+      - Fedora
+      - Debian
+      - CentOS
+      - Rocky Linux
+      - AlmaLinux
+      - openSUSE
+    - Apps
+      - **Coolify**   *An open-source & self-hostable Heroku / Netlify / Vercel alternative.*
+      - **Docker CE**  *Docker is an open source project that automates the deployment of code inside software containers. It uses OS-level virtualization to deliver software in packages called containers.*
+      - **GitLab CE**  *Gitlab is an open source DevOps platform. Its mission is to help teams collaborate on software development and to provide a place where everyone can contribute. This app allows you to manage changes to documents and more.*
+      - **Jitsi Meet**  *Jitsi is a set of open source projects that allows you to easily build and deploy secure video conferencing solutions. At the heart of Jitsi are Jitsi Videobridge and Jitsi Meet, which let you have conferences on the internet.*
+      - **LAMP Stack**  *LAMP describes a system which provides a Linux based Apache web server with PHP and MySQL database. All four components are open source projects.*
+      - **Nextcloud**  *Nextcloud is a  self-hosted productivity platform that keeps you in control. Nextcloud products are designed with compliance in mind, providing extensive data policy enforcement, encryption, user management and auditing capabilities. Nextcloud is committed to provide technology that is a perfect fit for your organization.*
+      - **Owncast**  *Owncast is a free and open source live video and web chat server for use with existing popular broadcasting software.*
+      - **PhotoPrism**  *PhotoPrism® is an AI-Powered Photos App for the Decentralized Web. It makes use of the latest technologies to tag and find pictures automatically without getting in your way.*
+      - **Prometheus Grafana** *Prometheus provides all necessary information for Grafana as a tool for monitoring server data, which is then displayed graphically.*
+      - **RustDesk**  *A remote desktop software, the open source TeamViewer alternative, works out of the box, no configuration required. You have full control of your data, with no concerns about security.*
+      - **WireGuard**  *WireGuard is an extremely simple yet fast and modern VPN that utilizes state-of-the-art cryptography. This app combines it with an intuitive Web-UI that makes it very easy to set up a WireGuard VPN, which can be used by all your devices to reach the internet through this server. This app can also be used to access your private cloud networks remotely.*
+      - **Wordpress**  *WordPress is used by more than 60 million websites, including 41% of the top 10 million websites as of May 2021, WordPress is one of the most popular content management system solutions in use. WordPress has also been used for other application domains, such as pervasive display systems (PDS).*
