@@ -1,0 +1,20 @@
+- [JetBrains](https://www.jetbrains.com/)
+   - [Toolbox App](https://www.jetbrains.com/toolbox-app/)  *Manage your IDEs the easy way*
+   - [Air]()  *An Agentic Development Environment*
+   - [RustRover](https://www.jetbrains.com/rust/)  *A powerful IDE for Rust*  (Free for non-commercial use)
+   - [IntelliJ IDEA]()  *The IDE for pro Java and Kotlin development*
+   - [GoLand]()  *And IDE for Go and Web*
+   - [PyCharm]()  *The Only Python IDE you need*
+   - [DataSpell]()  *The IDE for data analysis*
+   - [WebStorm]()  *A JavaScript and TypeScript IDE*  (Free for non-commercial use)
+   - [CLion]()  *A cross-platform C and C++ IDE*  (Free for non-commercial use)
+   - [PhpStorm]()  *A smart IDE for PHP and Web*
+   - [DataGrip]()  *The IDE for databases and SQL*  (Free for non-commercial use)
+   - [Rider]()  *All-in-one IDE for .NET and game development*  (Free for non-commercial use)
+   - [dotMemory]()  *.NET memory profiler*
+   - [dotTrace]()  *.NET performance profiler*
+   - [RubyMine]()  *A Ruby and Rails IDE*   (Free for non-commercial use)
+   - [Space Desktop]()  *A complete software development platform*
+   - [MPS]()  *An IDE for DSL development*
+   - [Android Studio]() by Google  *An IDE for Android app development*
+   - [Gateway]()  *A remote development hub*
